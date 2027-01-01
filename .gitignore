@@ -1,0 +1,23 @@
+node_modules/
+.next/
+out/
+.vercel/
+dist/
+build/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+
+# Local credentials and temporary files
+resendapi.txt
+supabase/.temp/
+*.tsbuildinfo
+
+# Environment secrets
+.env
+.env.*
+!.env.example
